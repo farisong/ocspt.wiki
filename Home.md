@@ -1,4 +1,5 @@
-# Dictionary
+# Dictionary #
+## Common ##
 | English | 中文         |
 |---------|--------------|
 | Study   | 临床研究     |
